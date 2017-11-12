@@ -50,6 +50,3 @@ Alternatively, if you just want general help and advice with QWWAD, please use h
 Developer info
 ==============
 We're very keen to receive contributions from other developers!  If you have fixed a bug or can provide a new feature, please see our [[Developer guide]].
-
-[[members limit=20]]
-[[download_button]]
