@@ -76,7 +76,17 @@ sudo port install gsl boost armadillo lapack blas
 
 Dependencies in Windows
 ----
-Windows users can try installing QWWAD inside an [MSYS2 terminal](http://www.msys2.org/).
+Working as a developer on Windows can be much more challenging than on Linux.  You may wish to install Ubuntu in a Virtual Machine, and work from there instead.  The following "guide" offers some suggestions that may be useful if you do decide to try developing QWWAD in Windows.
+
+You can try installing QWWAD inside an [MSYS2 terminal](http://www.msys2.org/).
+
+You can install the [Windows 10 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk), which may help generate native executable files for your Windows machine.
+
+To install the dependencies for MSYS2 builds using a mingw64 terminal, use:
+
+```bash
+pacman -S make
+```
 
 Configure the build
 ====
