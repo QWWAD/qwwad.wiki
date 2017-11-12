@@ -9,7 +9,7 @@ We provide ready-made packages for Ubuntu Linux and strongly recommend getting h
 The software should work on most other UNIX-based operating systems though.  We can't offer detailed support for every possible platform, but we give some general guidance that should work for most people.
 
 * [[Installing on Ubuntu]] (the easy, recommended way!)
-* [Installing from a package]
+* [[Installing from a package]]
 
 Example scripts
 ===============
@@ -19,25 +19,25 @@ P. Harrison and A. Valavanis, "Quantum Wells, Wires and Dots", 4th Ed. Wiley, Ch
 
 Once you're happy with the behaviour of a script, we encourage you to experiment by modifying it and testing the results.
 
-* [Example Scripts]
+* [[Example Scripts]]
 
 Running QWWAD programs directly
 ===============================
 The example scripts allow you to perform a wide range of common tasks quickly and easily, but QWWAD is capable of much more general, widely applicable tasks.  By using the programs directly, you can simulate your favourite weird materials, custom-made devices and operating conditions and output whichever chunk of data you like.
 
-* [QWWAD program index]
+* [[QWWAD program index]]
 
 Simulation case studies
 ============
 The QWWAD programs are designed to fit together nicely, to build up complete simulations of devices and nanostructures. The [Example Scripts] provide useful examples for simple cases, but QWWAD can be used for much more detailed simulations of complex systems. These case studies provide some useful examples:
 
-* [Case study: Quantum cascade laser bandstructure]
+* [[Case study: Quantum cascade laser bandstructure]]
 
 The QWWAD API (experimental feature!)
 =====================================
 Some of the functionality of QWWAD is made accessible to other programs through our API.  For example, you can easily add our Schroedinger solvers into your own open-source C++ program with just a couple of simple lines of code.
 
-* [QWWAD API]
+* [[QWWAD API]]
 
 Getting help
 ============
@@ -49,7 +49,7 @@ Alternatively, if you just want general help and advice with QWWAD, please use h
 
 Developer info
 ==============
-We're very keen to receive contributions from other developers!  If you have fixed a bug or can provide a new feature, please see our [Developer guide].
+We're very keen to receive contributions from other developers!  If you have fixed a bug or can provide a new feature, please see our [[Developer guide]].
 
 [[members limit=20]]
 [[download_button]]
