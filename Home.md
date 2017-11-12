@@ -8,7 +8,7 @@ We provide ready-made packages for Ubuntu Linux and strongly recommend getting h
 
 The software should work on most other UNIX-based operating systems though.  We can't offer detailed support for every possible platform, but we give some general guidance that should work for most people.
 
-* [Installing on Ubuntu] (the easy, recommended way!)
+* [[Installing on Ubuntu]] (the easy, recommended way!)
 * [Installing from a package]
 
 Example scripts
