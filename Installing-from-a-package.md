@@ -78,9 +78,7 @@ Dependencies in Windows
 ----
 Working as a developer on Windows can be much more challenging than on Linux.  You may wish to install Ubuntu in a Virtual Machine, and work from there instead.  The following "guide" offers some suggestions that may be useful if you do decide to try developing QWWAD in Windows.
 
-You can try installing QWWAD inside an [MSYS2 terminal](http://www.msys2.org/).
-
-You can install the [Windows 10 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk), which may help generate native executable files for your Windows machine.
+You can try installing QWWAD inside an [MSYS2 terminal](http://www.msys2.org/).  I haven't (yet) managed to get QWWAD working with the Visual Studio compiler, so the instructions below make use of the GNU GCC compiler instead.
 
 To install the dependencies for MSYS2 builds using a mingw64 terminal, use:
 
@@ -90,10 +88,13 @@ pacman -S --needed --noconfirm \
           git             \
           base-devel      \
           $ARCH-cmake     \
+          $ARCH-gcc       \
           $ARCH-ninja     \
           $ARCH-armadillo \
           $ARCH-boost     \
-          $ARCH-lapack
+          $ARCH-gsl       \
+          $ARCH-lapack    \
+          $ARCH-libxml++2.6
 ```
 
 Configure the build
@@ -103,6 +104,18 @@ After installing all the dependencies, you can now configure your workspace read
 ```bash
 cd ~/devel/qwwad-1.5.2-build
 ../qwwad-1.5.2/configure
+```
+
+Newer versions of QWWAD use the "CMake" build system, so instead of the above, you should run:
+```bash
+cd ~/devel/qwwad-1.6.0-build
+cmake ../qwwad-1.6.0/
+```
+
+If you are working in MSYS (for Windows builds), then you need:
+```bash
+cd ~/devel/qwwad-1.6.0-build
+cmake -G "MSYS Makefiles" ../qwwad-1.6.0/
 ```
 
 This will check that your system has all the required libraries and set up the build, using default options.  It will set the installation directory for QWWAD to a sensible default location.  On Ubuntu, this is "/usr/local/".  However, you can choose a different installation directory by using the --prefix configuration option.  For example, to set your installation folder to "/opt/", you can do:
