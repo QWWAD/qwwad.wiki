@@ -85,7 +85,15 @@ You can install the [Windows 10 SDK](https://developer.microsoft.com/en-us/windo
 To install the dependencies for MSYS2 builds using a mingw64 terminal, use:
 
 ```bash
-pacman -S make
+ARCH=mingw-w64-x86_64 # Assuming you're in a 64-bit shell
+pacman -S --needed --noconfirm \
+          git             \
+          base-devel      \
+          $ARCH-cmake     \
+          $ARCH-ninja     \
+          $ARCH-armadillo \
+          $ARCH-boost     \
+          $ARCH-lapack
 ```
 
 Configure the build
