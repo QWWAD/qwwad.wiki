@@ -74,6 +74,10 @@ Finally, the remaining dependencies can be obtained from MacPorts by typing the 
 sudo port install gsl boost armadillo lapack blas
 ```
 
+Dependencies in Windows
+----
+Windows users can try installing QWWAD inside an [MSYS2 terminal](http://www.msys2.org/).
+
 Configure the build
 ====
 After installing all the dependencies, you can now configure your workspace ready for building QWWAD:
