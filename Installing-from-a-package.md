@@ -7,7 +7,6 @@ Download the package
 Create a folder for building your copy of QWWAD.  I normally do this in a folder called "devel" in my home folder, but you can choose whatever you like.
 
 ~~~~
-::sh
 mkdir -p ~/devel
 cd ~/devel
 ~~~~
@@ -17,21 +16,18 @@ Download the latest version of the QWWAD package from https://launchpad.net/qwwa
 You can automatically download the file from the command-line by typing:
 
 ~~~~
-::sh
 wget https://launchpad.net/qwwad/1.5.x/1.5.2/+download/qwwad-1.5.2.tar.gz
 ~~~~
 
 Now unpack the package by typing:
 
 ~~~~
-::sh
 tar -xzf qwwad-1.5.2.tar.gz
 ~~~~
 
 This will have created a new subfolder called "qwwad-1.5.2" that contains all the source code for QWWAD.  Go into that folder and create a separate workspace to build the package:
 
 ~~~~
-::sh
 cd qwwad-1.5.2
 mkdir -p ../qwwad-1.5.2-build
 ~~~~
@@ -54,14 +50,12 @@ Dependencies in Ubuntu
 If you're using Ubuntu, and you have added our package repository, then you can get hold of all these dependencies automatically using:
 
 ~~~~
-::sh
 sudo apt-get build-dep qwwad
 ~~~~
 
 If you're not using the repository, and you just downloaded a package, you can get hold of the dependencies using:
 
 ~~~~
-::sh
 sudo apt-get install gfortran help2man libarmadillo-dev libboost-program-options-dev libgsl0-dev liblapacke-dev liblapack-dev libxml++2.6-dev
 ~~~~
 
@@ -77,7 +71,6 @@ Mac users first need to install a few development tools:
 Finally, the remaining dependencies can be obtained from MacPorts by typing the following in a terminal:
 
 ~~~~
-::sh
 sudo port install gsl boost armadillo lapack blas
 ~~~~
 
@@ -86,7 +79,6 @@ Configure the build
 After installing all the dependencies, you can now configure your workspace ready for building QWWAD:
 
 ~~~~
-::sh
 cd ~/devel/qwwad-1.5.2-build
 ../qwwad-1.5.2/configure
 ~~~~
@@ -94,7 +86,6 @@ cd ~/devel/qwwad-1.5.2-build
 This will check that your system has all the required libraries and set up the build, using default options.  It will set the installation directory for QWWAD to a sensible default location.  On Ubuntu, this is "/usr/local/".  However, you can choose a different installation directory by using the --prefix configuration option.  For example, to set your installation folder to "/opt/", you can do:
 
 ~~~~
-::sh
 ../qwwad-1.5.2/configure --prefix opt/
 ~~~~
 
@@ -103,14 +94,12 @@ Build QWWAD
 To compile and link the software, simply type:
 
 ~~~~
-::sh
 make
 ~~~~
 
 On modern machines, you can use the -j option to build on multiple processes at once, which can speed things up.  For example, to build in 4 simultaneous processes:
 
 ~~~~
-::sh
 make -j4
 ~~~~
 
@@ -119,14 +108,12 @@ Install QWWAD
 Finally, after the programs have finished building, you can install everything to your specified installation directory using:
 
 ~~~~
-::sh
 make install
 ~~~~
 
 If you chose to install it in a system folder rather than your home folder, you'll need to have root access to your machine:
 
 ~~~~
-::sh
 sudo make install
 ~~~~
 
