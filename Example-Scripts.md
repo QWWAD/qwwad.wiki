@@ -34,16 +34,22 @@ Run the examples
 ================
 We recommend creating a new folder in your home directory to provide a clean environment for running the scripts:
 
-    mkdir -p ~/qwwad-examples
-    cd ~/qwwad-examples
+```bash
+mkdir -p ~/qwwad-examples
+cd ~/qwwad-examples
+```
 
 You can run the example script by typing `sh` followed by the full name of the script.  For example,
 
-    sh /usr/share/qwwad/examples/schroedinger-solutions/finite-well-wf.sh
+```bash
+sh /usr/share/qwwad/examples/schroedinger-solutions/finite-well-wf.sh
+```
 
 This is a bit of a mouthful, so alternatively, you can copy the script into the folder you created (either by using the `cp` command or by using a file browser).  You can then run the script using the simpler command:
 
-    sh ./finite-well-wf.sh
+```bash
+sh ./finite-well-wf.sh
+```
 
 The script will display a chunk of text containing:
 
