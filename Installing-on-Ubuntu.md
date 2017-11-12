@@ -6,20 +6,18 @@ Our public package archive is available at https://launchpad.net/~qwwad-dev/+arc
 
 Add it to your list of software repositories by typing the following in a terminal:
 
-~~~~
-::sh
+```bash
 sudo apt-add-repository ppa:qwwad-dev/release
-~~~~
+```
 
 Press Enter when prompted, to complete the process.
 
 Now update your list of software and install QWWAD:
 
-~~~~
-::sh
+```bash
 sudo apt-get update
 sudo apt-get install qwwad
-~~~~
+```
 
 That's all!
 
@@ -37,9 +35,9 @@ One good (and free!) option for a VM is [Oracle VirtualBox](https://www.virtualb
 * After installation, start Ubuntu and open up a terminal window (CTRL+ALT+T).
 * Install some useful development headers:
 
-~~~~~~
+```bash
 sudo apt-get install dkms linux-headers-generic
-~~~~~~
+```
 
 * Now in the VirtualBox menu, choose: Devices->Insert Guest Additions CD Image... option.  An automated installer should start inside your Ubuntu VM.  Follow the instructions, and restart Ubuntu after it has finished
 * You can now use the simple automated QWWAD installer as described at the top of this page!
