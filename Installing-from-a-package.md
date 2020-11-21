@@ -1,4 +1,4 @@
-We recommend that you [install QWWAD in Ubuntu](Installing on Ubuntu), since it's much easier, all software dependencies are installed automatically and it will automatically keep your software updated.  If, however, you're using a different operating system, this will probably be your preferred option.
+We recommend that you [[install QWWAD in Ubuntu|Installing on Ubuntu]], since it's much easier, all software dependencies are installed automatically and it will automatically keep your software updated.  If, however, you're using a different operating system, this will probably be your preferred option.
 
 The following sections describe a fairly general set of steps for building and installing QWWAD.  There are also some [additional notes](ARC installation) that probably only apply to users of the ARC supercomputer at the University of Leeds.
 
