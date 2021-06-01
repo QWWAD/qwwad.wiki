@@ -8,7 +8,7 @@ Before working with the source code, you will need to install all relevant depen
 
 Sign into Github
 ====
-The latest QWWAD code is manged using a Git repository, located at https://github.com/QWWAD/qwwad
+The latest QWWAD code is managed using a Git repository, located at https://github.com/QWWAD/qwwad
 
 You will need to sign up for a free Github account if you don't already have one.  There is an option to do this when you follow the link above.
 
